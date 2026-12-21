@@ -1,64 +1,78 @@
 <div align="center">
 
-<img src="docs/assets/.readme/01-hero.png" alt="Masla-e-Karachi" width="100%">
-
-<br>
-<br>
-
-# MASLA-E-KARACHI
-
-**Masla batao, hisaab lo.**
-
-An anonymous civic reporting platform for the people of Karachi.<br>
-Report a problem. Pin it on a public map. Hold the system accountable.
+<img src="docs/assets/.readme/banner.svg" alt="Masla-e-Karachi landing website" width="100%">
 
 <br>
 
-[![Live Site](https://img.shields.io/badge/Live_Site-Visit-39FF14?style=for-the-badge&labelColor=0d0d0d)](https://buildsbyaliyan.github.io/masla-e-karachi-landing/)
+[![Live site](https://img.shields.io/badge/Landing_site-Visit-39FF14?style=for-the-badge&labelColor=0d0d0d)](https://buildsbyaliyan.github.io/masla-e-karachi-landing/)
 &nbsp;
-[![Platform](https://img.shields.io/badge/Platform-maslaekarachi.pk-39FF14?style=for-the-badge&labelColor=0d0d0d)](https://maslaekarachi.pk)
+[![Live demo](https://img.shields.io/badge/Live_demo-Vercel-39FF14?style=for-the-badge&labelColor=0d0d0d&logo=vercel&logoColor=39FF14)](https://masla-e-karachi.vercel.app/en)
+&nbsp;
+[![Full platform repo](https://img.shields.io/badge/Platform_source-GitHub-39FF14?style=for-the-badge&labelColor=0d0d0d&logo=github&logoColor=39FF14)](https://github.com/BuildsByAliyan/masla-e-karachi)
 
 ![HTML5](https://img.shields.io/badge/HTML5-0d0d0d?style=flat-square&logo=html5&logoColor=39FF14)
 ![CSS3](https://img.shields.io/badge/CSS3-0d0d0d?style=flat-square&logo=css3&logoColor=39FF14)
 ![JavaScript](https://img.shields.io/badge/Vanilla_JS-0d0d0d?style=flat-square&logo=javascript&logoColor=39FF14)
 ![GitHub Pages](https://img.shields.io/badge/Hosted_on-GitHub_Pages-0d0d0d?style=flat-square&logo=github&logoColor=39FF14)
-![Zero Dependencies](https://img.shields.io/badge/Dependencies-0-0d0d0d?style=flat-square&labelColor=0d0d0d&color=39FF14)
+![Dependencies](https://img.shields.io/badge/Dependencies-0-0d0d0d?style=flat-square&labelColor=0d0d0d&color=39FF14)
+![CSP](https://img.shields.io/badge/CSP-strict-0d0d0d?style=flat-square&labelColor=0d0d0d&color=39FF14)
+[![Site check](https://github.com/BuildsByAliyan/masla-e-karachi-landing/actions/workflows/check.yml/badge.svg)](https://github.com/BuildsByAliyan/masla-e-karachi-landing/actions/workflows/check.yml)
+
+**Masla batao, hisaab lo.**
 
 <br>
 
 [Overview](#overview) &nbsp;•&nbsp;
+[Live demo](#see-it-live) &nbsp;•&nbsp;
 [The Problem](#the-problem--the-solution) &nbsp;•&nbsp;
 [How It Works](#how-it-works) &nbsp;•&nbsp;
-[Accountability](#built-for-accountability) &nbsp;•&nbsp;
+[Security](#security) &nbsp;•&nbsp;
 [Getting Started](#getting-started) &nbsp;•&nbsp;
-[Customization](#customization) &nbsp;•&nbsp;
 [Deployment](#deployment) &nbsp;•&nbsp;
 [Credits](#credits)
 
 </div>
 
-<br>
+<img src="docs/assets/.readme/divider.svg" width="100%" alt="">
 
 ## OVERVIEW
 
-This repository contains the **official landing website** for Masla-e-Karachi: a clean, fast, framework-free introduction to the platform and its mission.
+This repository is the **official landing website** of Masla-e-Karachi: a fast, framework-free introduction to an anonymous civic-complaints platform for Karachi. Report a problem, pin it on a public map, and hold the system accountable.
 
 > [!NOTE]
-> This repo is the landing site only. The full reporting platform is currently **under development** at [maslaekarachi.pk](https://maslaekarachi.pk).
+> This repo is the landing site only. The full platform (Next.js + Supabase) lives in its own repository: **[BuildsByAliyan/masla-e-karachi](https://github.com/BuildsByAliyan/masla-e-karachi)**. A read-only demo with sample data is online at **[masla-e-karachi.vercel.app](https://masla-e-karachi.vercel.app/en)**.
 
 |  |  |
 | :-- | :-- |
-| **Live site** | [buildsbyaliyan.github.io/masla-e-karachi-landing](https://buildsbyaliyan.github.io/masla-e-karachi-landing/) |
-| **Platform** | [maslaekarachi.pk](https://maslaekarachi.pk) *(in development)* |
+| **Landing site** | [buildsbyaliyan.github.io/masla-e-karachi-landing](https://buildsbyaliyan.github.io/masla-e-karachi-landing/) |
+| **Live demo** | [masla-e-karachi.vercel.app](https://masla-e-karachi.vercel.app/en) *(sample data only)* |
+| **Platform source** | [github.com/BuildsByAliyan/masla-e-karachi](https://github.com/BuildsByAliyan/masla-e-karachi) |
 | **Stack** | Plain HTML, CSS and vanilla JavaScript |
 | **Tooling** | No frameworks. No npm. No build step. |
-| **Language** | English |
 | **Theme** | Dark charcoal with neon green |
 | **Pages** | Home · How It Works · Privacy · FAQ · Terms · 404 |
 
 <br>
 
+## SEE IT LIVE
+
+The home page has a **"See it live"** section with real screenshots of the demo and links to the source code, the 19-page project presentation and the promo video.
+
+<table>
+<tr>
+<td width="50%"><img src="docs/assets/images/preview/feed.webp" alt="Public feed with real photos"></td>
+<td width="50%"><img src="docs/assets/images/preview/complaint.webp" alt="Complaint page with status timeline"></td>
+</tr>
+<tr>
+<td align="center"><sub>Public feed</sub></td>
+<td align="center"><sub>Complaint page, status timeline and responsible authority</sub></td>
+</tr>
+</table>
+
+<br>
+
 ## THE PROBLEM / THE SOLUTION
+
 
 <div align="center">
 <img src="docs/assets/.readme/02-problem-solution.png" alt="The problem: open gutters, broken roads, uncollected garbage, fear of being exposed. The solution: report anonymously, public problem map, officer must respond, proof plus community check." width="100%">
@@ -71,6 +85,8 @@ Karachi's everyday problems are visible to everyone, yet most go unreported beca
 <br>
 
 ## HOW IT WORKS
+
+<img src="docs/assets/.readme/flow.svg" width="100%" alt="Report, moderate, authority, community verification, resolved">
 
 <div align="center">
 <img src="docs/assets/.readme/03-how-it-works.png" alt="How it works: four steps — Category, Location, Photo or Video, Details — followed by a secret tracking code." width="100%">
@@ -113,6 +129,21 @@ On submission, every report receives a **secret tracking code** (e.g. `MEK-8F3K-
 
 <br>
 
+## SECURITY
+
+A static site has a small attack surface, and this one keeps it small on purpose.
+
+| Protection | How |
+| :-- | :-- |
+| **Strict CSP on every page** | `default-src 'none'`, own scripts and styles only, one inline script allowed by SHA-256 hash, no `unsafe-inline`, no `unsafe-eval` |
+| **Zero third-party code** | Fonts, scripts and icons are self-hosted. No CDN, no analytics, no trackers |
+| **Clickjacking guard** | The page hides itself if another site frames it (GitHub Pages cannot send `X-Frame-Options`) |
+| **Safe links and text** | Only `https://` links from `config.js`; `rel="noopener"` on external links; translated text is sanitised, never raw `innerHTML` |
+| **Automatic gate** | `python3 tools/check_site.py docs` runs on every push and fails on a weakened CSP, stale hash, inline styles, broken links and more |
+| **Disclosure** | [`SECURITY.md`](SECURITY.md) and `/.well-known/security.txt` |
+
+<br>
+
 ## GETTING STARTED
 
 Run the site locally with a single command from the project root:
@@ -132,10 +163,12 @@ masla-e-karachi-landing/
 │   ├── css/                   # variables, base, layout, components, pages (bundled)
 │   ├── js/                    # config, i18n, main, counter, faq, base-404
 │   ├── lang/en.json           # All site text, in one file
+│   ├── .well-known/security.txt
 │   ├── assets/                # Fonts, images, favicons
 │   └── humans.txt · robots.txt · sitemap.xml · .nojekyll
 ├── tools/                     # Helper scripts and sources (not deployed)
-└── project-reference/         # Project context files (not deployed)
+├── .github/                   # CI check, Dependabot, PR template
+└── SECURITY.md · LICENSE · README.md
 ```
 
 <br>
@@ -144,7 +177,7 @@ masla-e-karachi-landing/
 
 | To change | Edit |
 | :-- | :-- |
-| **Links and settings** | `docs/js/config.js` — platform link, contact email, site URL, developer info |
+| **Links and settings** | `docs/js/config.js` — live-demo link (`LIVE_SITE_URL`), contact email, site URL, developer info |
 | **Contact email** | `CONTACT_EMAIL` in `docs/js/config.js`. If left empty, the FAQ shows *"Contact email will be added at launch."* |
 | **Text content** | `docs/lang/en.json` — the only file that holds site copy |
 | **Colors, fonts, spacing** | `docs/css/variables.css` |
@@ -173,6 +206,7 @@ Run from the project root: `python3 tools/<script>.py docs`
 | :-- | :-- |
 | `make_favicons.py` | Generates every favicon size from `tools/favicon-source/favicon.png` *(requires Pillow)* |
 | `apply_author_meta.py` | Applies author meta tags and JSON-LD `sameAs` links from `developer.json` |
+| `check_site.py` | **Security and quality gate** (also runs in CI): CSP rules, CSP script hash, inline styles/handlers, `rel="noopener"`, broken links, empty `CNAME` |
 | `find_unused.py` | Reports unused files, CSS classes and language keys *(read-only, deletes nothing)* |
 | `developer.json` | Developer name and links. Keep in sync with `DEVELOPER` in `docs/js/config.js` |
 
@@ -221,7 +255,7 @@ Create `docs/CNAME` containing **one line**: the domain only, with no `https://`
 ## CREDITS
 
 <div align="center">
-<img src="docs/assets/.readme/05-credits-footer.png" alt="Designed and built by Aliyan Saleem. HTML, CSS, JavaScript, GitHub Pages. Plain code. No frameworks. No build step." width="100%">
+<img src="docs/assets/.readme/footer.svg" alt="Masla batao, hisaab lo." width="100%">
 
 <br>
 <br>

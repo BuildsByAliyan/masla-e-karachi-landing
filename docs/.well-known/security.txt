@@ -1,0 +1,4 @@
+Contact: https://github.com/BuildsByAliyan/masla-e-karachi-landing/security/advisories/new
+Expires: 2027-12-01T00:00:00.000Z
+Preferred-Languages: en, ur
+Canonical: https://buildsbyaliyan.github.io/masla-e-karachi-landing/.well-known/security.txt

@@ -18,10 +18,10 @@
   if (window.MEK_CONFIG) { return; } /* do baar load ho to pehli wali rahe */
 
   window.MEK_CONFIG = Object.freeze({
-    /* Asli Masla-e-Karachi website. "Visit Real Website" ke saare buttons
+    /* Live demo (Vercel, sample data). "Open the Live Demo" ke saare buttons
        yahi link kholte hain. Sirf https:// links chalte hain.
-       Link badalna ho to sirf yeh ek line badlo. */
-    LIVE_SITE_URL: 'https://maslaekarachi.pk',
+       Asli domain lagne par sirf yeh ek line badlo. */
+    LIVE_SITE_URL: 'https://masla-e-karachi.vercel.app/en',
 
     /* Contact email. Abhi khali hai, isliye pages par
        "Contact email will be added at launch" likha aata hai.
